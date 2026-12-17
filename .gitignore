@@ -1,0 +1,24 @@
+# ===== 本地部署绑定（不随仓库上传）=====
+# .coze 是 Coze CLI 本地 Pages 部署绑定文件，含平台项目/应用 ID，仅供本地继续使用 Coze 部署时保留。
+.coze
+
+# ===== 依赖与缓存 =====
+node_modules/
+.pnpm-store/
+
+# ===== 构建产物与日志（仅保留根 index.html 作为最终交付物）=====
+build/
+dist/
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+
+# ===== 编辑器 =====
+.idea/
+.vscode/
+*.swp
